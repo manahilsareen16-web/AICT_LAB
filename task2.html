@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Age Calculator</title>
+  </head>
+  <body>
+
+    <h1>Age Calculator</h1>
+
+    <button onclick="calculateAge()">Calculate Age</button>
+    <h2 id="result"></h2>
+
+    <script>
+      function calculateAge() {
+
+        // Ask user to enter birth year
+        let birthYear = prompt("Enter your birth year:");
+
+        // Convert input into a number
+        birthYear = Number(birthYear);
+
+        // Current year
+        let currentYear = 2026;
+
+        // Calculate age
+        let age = currentYear - birthYear;
+
+        // Display result
+        document.getElementById("result").innerHTML =
+          "Your age is: " + age + " years";
+      }
+    </script>
+
+  </body>
+</html>
