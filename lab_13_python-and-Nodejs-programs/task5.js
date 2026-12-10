@@ -1,0 +1,11 @@
+const consumerName = &quot;Usman Ali&quot;;
+const meterNumber = &quot;MTR-4582&quot;;
+const unitsConsumed = 250;
+const ratePerUnit = 10;
+const totalBill = unitsConsumed * ratePerUnit;
+console.log(&quot;Electricity Bill&quot;);
+console.log(&quot;Consumer Name:&quot;, consumerName);
+console.log(&quot;Meter Number:&quot;, meterNumber);
+console.log(&quot;Units Consumed:&quot;, unitsConsumed);
+console.log(&quot;Rate per Unit: Rs.&quot;, ratePerUnit);
+console.log(&quot;Total Bill: Rs.&quot;, totalBill);

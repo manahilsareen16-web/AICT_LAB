@@ -1,0 +1,11 @@
+const subject1 = 78;
+const subject2 = 85;
+const subject3 = 90;
+const totalMarks = subject1 + subject2 + subject3;
+const averageMarks = totalMarks / 3;
+console.log(&quot;Student Marks&quot;);
+console.log(&quot;Subject 1:&quot;, subject1);
+console.log(&quot;Subject 2:&quot;, subject2);
+console.log(&quot;Subject 3:&quot;, subject3);
+console.log(&quot;Total Marks:&quot;, totalMarks);
+console.log(&quot;Average Marks:&quot;, averageMarks.toFixed(2));
